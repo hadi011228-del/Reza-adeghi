@@ -13,7 +13,7 @@ html{
     color: white;
     transition: 1s;
     border-radius:10px;
-} 
+}
 .btn:hover{
 color: aqua;
 font-size: large;
@@ -70,4 +70,7 @@ span{
 }
 h3{
     color: aqua;
+}
+.chanel{
+    margin-left: 10px;
 }
